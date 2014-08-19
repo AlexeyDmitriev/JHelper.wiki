@@ -1,2 +1,2 @@
 Welcome to the JHelper wiki!  
-[Configuration](/wiki/configuration)
+[Configuration](/AlexeyDmitriev/JHelper/wiki/configuration)
