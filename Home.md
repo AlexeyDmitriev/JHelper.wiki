@@ -1,1 +1,2 @@
-Welcome to the JHelper wiki!
+Welcome to the JHelper wiki!  
+[Configuration](/wiki/configuration)
