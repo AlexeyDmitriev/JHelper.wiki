@@ -1,1 +1,0 @@
-[Configuration](/wiki/configuration)
