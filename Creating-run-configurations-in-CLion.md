@@ -1,1 +1,2 @@
-To be done.
+ + Create CMake targrt: in CMakeLists.txt you need to add `add_executable(nameOfTarget pathFromRootToCppFiles)`
+ + Go to `Run-Edit configurations...-+-Application`. Choose name for configuration and target created in `CMakeLists.txt`
