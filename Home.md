@@ -1,3 +1,3 @@
 Welcome to the JHelper wiki!  
-[Configuration](/AlexeyDmitriev/JHelper/wiki/Configuration)
-[Usage](/AlexeyDmitriev/JHelper/wiki/Usage)
++ [Configuration](/AlexeyDmitriev/JHelper/wiki/Configuration)
++ [Usage](/AlexeyDmitriev/JHelper/wiki/Usage)
