@@ -1,0 +1,3 @@
+To create click "Plus" icon (or use shortcut) and fill all the fields.
+After that run configuration will be created and you'll be able to run it choosing it in the select-box on the toolbar. 
+After you run it output file will be generated and "output" configuration will be run. 
