@@ -1,3 +1,5 @@
+* 0.2.5
+    * UI: When you create a task, you should type name only once.
 * 0.2.4
     * "Copy Output" action.
     * Class files are opened automatically on task creation.
