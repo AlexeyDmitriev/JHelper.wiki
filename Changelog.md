@@ -7,3 +7,5 @@
 * 0.2 
   * Possibility to add/edit tests
   * Possibility to create own templates
+* 0.1
+  * First published version
