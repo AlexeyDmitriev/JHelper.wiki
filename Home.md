@@ -4,4 +4,5 @@ You may found some discussion [on CodeForces](http://codeforces.com/blog/entry/1
 
 + [Configuration](/AlexeyDmitriev/JHelper/wiki/Configuration)
 + [Usage](/AlexeyDmitriev/JHelper/wiki/Usage)
++ [Changelog](/AlexeyDmitriev/JHelper/wiki/Changelog)
 + [Credits](/AlexeyDmitriev/JHelper/wiki/Credits)
