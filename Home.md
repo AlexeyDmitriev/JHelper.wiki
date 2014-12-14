@@ -1,4 +1,7 @@
-Welcome to the JHelper wiki!  
+JHelper is plugin for writing programming contest in C++ in CLion and AppCode.
+
+You may found some discussion [on CodeForces](http://codeforces.com/blog/entry/13369)
+
 + [Configuration](/AlexeyDmitriev/JHelper/wiki/Configuration)
 + [Usage](/AlexeyDmitriev/JHelper/wiki/Usage)
 + [Credits](/AlexeyDmitriev/JHelper/wiki/Credits)
