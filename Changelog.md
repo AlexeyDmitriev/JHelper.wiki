@@ -1,3 +1,5 @@
+* 0.3
+    * Supports multitests.
 * 0.2.5
     * UI: When you create a task, you should type name only once.
 * 0.2.4
