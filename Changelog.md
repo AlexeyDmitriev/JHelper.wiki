@@ -1,3 +1,5 @@
+* 0.3.1
+    * Operators are not deleted.
 * 0.3
     * Supports multitests.
 * 0.2.5
