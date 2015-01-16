@@ -1,3 +1,5 @@
+* 0.4
+    * Parsers added (Codeforces, Timus)
 * 0.3.1
     * Operators are not deleted.
 * 0.3
