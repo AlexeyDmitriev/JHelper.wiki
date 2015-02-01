@@ -1,3 +1,6 @@
+
+* 0.4.1
+    * Parsers from [CHelper Chrome extension](/AlexeyDmitriev/JHelper/wiki/Chrome-extension) supported
 * 0.4
     * Parsers added (Codeforces, Timus)
 * 0.3.1
