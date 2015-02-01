@@ -16,3 +16,5 @@
 
 [How to create run configuration in AppCode?](/AlexeyDmitriev/JHelper/wiki/Creating-run-configurations-in-AppCode)  
 [How to create run configuration in CLion?](/AlexeyDmitriev/JHelper/wiki/Creating-run-configurations-in-CLion)
+
+ + You also may install [Chrome Extension](/AlexeyDmitriev/JHelper/wiki/Chrome-extension) to parse task from your browsers.
