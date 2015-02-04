@@ -1,4 +1,5 @@
-
+* 0.4.2
+    * Fixed compilation error with name.out output
 * 0.4.1
     * Parsers from [CHelper Chrome extension](/AlexeyDmitriev/JHelper/wiki/Chrome-extension) supported
 * 0.4
