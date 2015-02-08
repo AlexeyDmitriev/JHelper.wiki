@@ -1,3 +1,5 @@
+* 0.5.1
+    * Fixed run.template to really skip unchecked tests
 * 0.5
     * It's now possible to uncheck some tests so that solution is not run on them
     * __compiability of run.template broken__. In order to fix compilation you need to delete (or move) `run.template` in root directory of your project and then re-apply your changes, if any. It should be done even if you didn't customize the template
