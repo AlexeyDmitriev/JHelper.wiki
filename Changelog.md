@@ -1,3 +1,7 @@
+* 0.5.2
+    * It's now possible to turn off code elimination completely
+    * Default custom filename for output is now "output.txt"
+    * Fixed project reloading 
 * 0.5.1
     * Fixed run.template to really skip unchecked tests
 * 0.5
