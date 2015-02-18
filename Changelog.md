@@ -1,3 +1,5 @@
+* 0.5.3
+    * Possibility to remove tasks
 * 0.5.2
     * It's now possible to turn off code elimination completely
     * Default custom filename for output is now "output.txt"
