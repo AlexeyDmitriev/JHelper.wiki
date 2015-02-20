@@ -1,3 +1,5 @@
+* 0.5.4
+    * Editing test now don't throw exceptions on each save
 * 0.5.3
     * Possibility to remove tasks
 * 0.5.2
