@@ -1,3 +1,6 @@
+* 0.5.5
+    * Compatibility with current EAP (141.102.4)
+    * Fixed exception on task editing
 * 0.5.4
     * Editing test now don't throw exceptions on each save
 * 0.5.3
