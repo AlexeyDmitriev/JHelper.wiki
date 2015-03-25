@@ -1,3 +1,7 @@
+
+* 0.5.6
+    * Updated CHelper to 3.94 (Fixed hackerrank parser)
+    * Rewrite test dialog (now esc close it without saving and Ctrl+Enter - saves and exit)
 * 0.5.5
     * Compatibility with current EAP (141.102.4)
     * Fixed exception on task editing
