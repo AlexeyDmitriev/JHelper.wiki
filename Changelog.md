@@ -1,4 +1,6 @@
-
+* 0.6
+    * Possibility to delete several tasks faster (after deletion some configuration gets selected)
+    * Possibility to switch between debug and release with ComboBox on toolbar (affects only testrunner configuration)
 * 0.5.6
     * Updated CHelper to 3.94 (Fixed hackerrank parser)
     * Rewrite test dialog (now esc close it without saving and Ctrl+Enter - saves and exit)
