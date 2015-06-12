@@ -1,5 +1,5 @@
  + Install JHelper plugin using plugin repository browser in your IDE:  
-`Preferences-Plugins-Browse Repositories`
+`File-Settings-Plugins-Browse Repositories`
 
  + Make possible to call JHelper action. Yo should do one or both of the following:
    + Add icons of actions to menu or toolbar. `Click to the toolbar-Customize menus and toolbars-Main menu/toolbar-Add after-Plugins-JHelper-select all`
