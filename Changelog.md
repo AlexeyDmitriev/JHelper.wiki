@@ -1,3 +1,5 @@
+* 0.6.1
+    * Automatically open tasks parsed from Chrome
 * 0.6
     * Possibility to delete several tasks faster (after deletion some configuration gets selected)
     * Possibility to switch between debug and release with ComboBox on toolbar (affects only testrunner configuration)
