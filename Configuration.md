@@ -3,7 +3,7 @@
 
  + Make possible to call JHelper action. Yo should do one or both of the following:
    + Add icons of actions to menu or toolbar. Go to `File-Settings-Appearance & Behavior-Menus and Toolbars-Main Menu/Toolbar-Add after-Plugins-JHelper-select all`. Make the toolbar visible to see the icons. `View - ToolBar`
-   + Add shortcuts for actions. `Settings-Keymap-Plugins-JHelper`
+   + Add shortcuts for actions. `File-Settings-Keymap-Plugins-JHelper`
 
  + Optionally download [the example project](https://github.com/AlexeyDmitriev/jhelper-example-project), where some configuration is already made.
 
