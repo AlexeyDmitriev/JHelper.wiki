@@ -2,6 +2,7 @@
     * Update CHelper:
         * Kattis support
         * Move Codechef parser to Chrome.
+    * Code reformatting in submission file.
 * 0.6.1
     * Automatically open tasks parsed from Chrome
 * 0.6
