@@ -1,5 +1,6 @@
 * 0.7
     * It's now possible to uncheck "Known answer?" in test editing dialog. In that case output will not be checked
+    * CHelper updated
     * **Compatibility of run.template is broken.** In order to fix compilation you need to delete (or move) run.template in root directory of your project and then re-apply your changes, if any. It should be done even if you didn't customize the template
 * 0.6.2
     * Update CHelper:
