@@ -1,3 +1,5 @@
+* 0.8
+    * Support for "local regex" input type. 
 * 0.7
     * It's now possible to uncheck "Known answer?" in test editing dialog. In that case output will not be checked
     * CHelper updated
