@@ -17,4 +17,6 @@
 [How to create run configuration in AppCode?](/AlexeyDmitriev/JHelper/wiki/Creating-run-configurations-in-AppCode)  
 [How to create run configuration in CLion?](/AlexeyDmitriev/JHelper/wiki/Creating-run-configurations-in-CLion)
 
+ + If you plan to run submission code locally(for example for CodeJam, HackerCup), please also [configure it](https://github.com/AlexeyDmitriev/JHelper/wiki/Local-run-configuration).
+
  + You also may install [Chrome Extension](/AlexeyDmitriev/JHelper/wiki/Chrome-extension) to parse task from your browsers.
