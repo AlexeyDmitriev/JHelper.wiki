@@ -1,3 +1,5 @@
+* 0.8.2 
+    * Add hackerearth parser
 * 0.8
     * Support for "local regex" input type. Note you should [configure](https://github.com/AlexeyDmitriev/JHelper/wiki/Local-run-configuration) the project before using it
 * 0.7
