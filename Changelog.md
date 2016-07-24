@@ -1,3 +1,5 @@
+* 0.8.4
+    * Turned off code elimination by default. Pleas revise your settings
 * 0.8.2 
     * Add hackerearth parser
 * 0.8
