@@ -1,3 +1,5 @@
+* 0.9
+    * Now includes inlined when they point to inside project (not when they are in quotes as before)
 * 0.8.4
     * Turned off code elimination by default. Pleas revise your settings
 * 0.8.2 
