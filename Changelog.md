@@ -1,3 +1,9 @@
+* 0.10
+    * Support CLion 2016.3
+        * Switch configuration now changes global setting AND setting for testrunner
+        * Rewrite task saving so that random exceptions are not thrown
+* 0.9.2
+    * Support AtCoder and CodeAcademy parsers 
 * 0.9
     * Now includes inlined when they point to inside project (not when they are in quotes as before)
 * 0.8.4
