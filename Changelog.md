@@ -1,3 +1,5 @@
+* 0.11
+    * Support CLion 2016.3.2: return back to changing only settings for testrunner
 * 0.10
     * Support CLion 2016.3
         * Switch configuration now changes global setting AND setting for testrunner
