@@ -1,3 +1,5 @@
+* 0.12
+    * Support CLion 2017.1: fix detecting pragma once
 * 0.11
     * Support CLion 2016.3.2: return back to changing only settings for testrunner
 * 0.10
