@@ -1,3 +1,5 @@
+* 0.14
+    * Update Chelper dependency to support Competitive companion extension.
 * 0.12
     * Support CLion 2017.1: fix detecting pragma once
 * 0.11
