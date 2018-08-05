@@ -1,3 +1,6 @@
+* 0.15
+    * Fixed running in newer CLion versions
+    * Move debug/release changer to the combobox with run configurations.
 * 0.14
     * Update Chelper dependency to support Competitive companion extension.
 * 0.12
