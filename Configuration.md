@@ -14,7 +14,6 @@
    + Choose run file. It is file generated to test your solution on added test. __Should be a part of run configuration called "testrunner"__
    + Put you library files somewhere so that you can include them from tasks. For CLion each file should be mentioned in CMakeLists.txt until [CPP-263](https://youtrack.jetbrains.com/issue/CPP-263) is fixed 
 
-[How to create run configuration in AppCode?](/AlexeyDmitriev/JHelper/wiki/Creating-run-configurations-in-AppCode)  
 [How to create run configuration in CLion?](/AlexeyDmitriev/JHelper/wiki/Creating-run-configurations-in-CLion)
 
  + If you plan to run submission code locally(for example for CodeJam, HackerCup), please also [configure it](https://github.com/AlexeyDmitriev/JHelper/wiki/Local-run-configuration).
