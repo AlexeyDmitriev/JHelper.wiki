@@ -1,4 +1,4 @@
-JHelper is plugin for writing programming contest in C++ in [CLion](https://www.jetbrains.com/clion/) and [AppCode](https://www.jetbrains.com/objc/).
+JHelper is plugin for writing programming contest in C++ in [CLion](https://www.jetbrains.com/clion/)
 
 You may found some discussion [on CodeForces](http://codeforces.com/blog/entry/13369)
 
