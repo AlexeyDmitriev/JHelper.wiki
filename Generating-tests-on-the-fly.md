@@ -2,7 +2,7 @@ Sometimes you need to run a big test, but it's not convenient to do that by hand
 
 1. In solver class add a function to generate a test and a variable to show number of times it should be run.
 
-```class
+```cpp
 static constexpr int kStressIterations = 0;
 void generateTest(std::ostream& test) {
 }
