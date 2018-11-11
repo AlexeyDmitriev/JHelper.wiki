@@ -8,4 +8,4 @@ To do so you need:
 + Open problem page on one of supported Online Judges.
 + Click "Plus" button at the end of URL bar. (Only shown for supported pages)
 
-Various OJs are supported, you may see the list [here]https://github.com/jmerle/competitive-companion#supported-websites)
+Various OJs are supported, you may see the list [here](https://github.com/jmerle/competitive-companion#supported-websites)
