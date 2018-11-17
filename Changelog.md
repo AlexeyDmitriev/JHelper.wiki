@@ -1,3 +1,6 @@
+* 0.16
+    * Auto switching to a file when changing task
+    * Auto selecting task when changing a file
 * 0.15
     * Fixed running in newer CLion versions
     * Move debug/release changer to the combobox with run configurations.
