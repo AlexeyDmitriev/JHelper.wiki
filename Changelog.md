@@ -1,3 +1,5 @@
+* 0.16.2
+    * Support CLion 2019.1
 * 0.16
     * Auto switching to a file when changing task
     * Auto selecting task when changing a file
