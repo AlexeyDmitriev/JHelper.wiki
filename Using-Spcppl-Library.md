@@ -10,4 +10,10 @@ target_link_libraries(testrunner spcppl)
 target_link_libraries(output spcppl)  
 target_link_libraries(test spcppl)
 ```
-* 
+* Clion should prompt you to now refresh the CMakeLists.txt, if you do not have auto-refresh configured. If it does not prompt you, and you are not absolutely certain you have auto-refresh configured go to `File - Reload Cmake Project`. Doing this is absolutely critical, if Clion is using the old Cmake, the importing of the library will not work! 
+* Now test your usage of the library out. Add the following code block in your "Task.cpp":
+```
+for (int i : range(10)) {
+  out << i << std::endl;
+}
+```
