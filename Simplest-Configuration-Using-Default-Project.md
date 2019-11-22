@@ -9,3 +9,5 @@ At the bottom of your window you should see the event log panel which should say
 This completes the basics of setting up JHelper quickly, from here go to the Browser extension wiki page to quickly add tasks from Codeforces, and familiarize yourself with the 6 buttons for the JHelper extension. 
 
 Note: If you accidentally delete your task, do not worry, the source code is easily recoverable right clicking your “jhelper-example-project” directory and selecting `Local History - Show History`, your source code will be right there. 
+
+As a next step to add the spcppl library go to the [Using Spcppl Library](https://github.com/AlexeyDmitriev/JHelper/wiki/Using-Spcppl-Library) page. 
