@@ -17,3 +17,4 @@ for (int i : range(10)) {
   out << i << std::endl;
 }
 ```
+Clion will not immediately recognize what this range function is, and thus will underline it in red. Press `Option+Return` (on mac) or `Alt+Return` (on linux) with the cursor over the "range" to import it.  
