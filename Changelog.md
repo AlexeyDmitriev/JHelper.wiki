@@ -1,3 +1,5 @@
+* 0.16.3
+    * Support CLion 2020.1
 * 0.16.2
     * Support CLion 2019.1
 * 0.16
