@@ -1,3 +1,9 @@
+* 0.17
+    * Technical update: switch to gradle
+* 0.17
+    * Support for inline inlining for topcoder
+* 0.16.4
+    * Support for WSL
 * 0.16.3
     * Support CLion 2020.1
 * 0.16.2
