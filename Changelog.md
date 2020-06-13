@@ -1,4 +1,6 @@
-* 0.17
+* 0.18
+    * CopyAction now regenerates output file
+* 0.17.1
     * Technical update: switch to gradle
 * 0.17
     * Support for inline inlining for topcoder
