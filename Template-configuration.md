@@ -14,5 +14,5 @@ Examples of what one can do by changing templates:
 + [Add a GCJ style output](/AlexeyDmitriev/JHelper/wiki/Adding-a-GCJ-style-output)
 + [Create a method for precalculations](/AlexeyDmitriev/JHelper/wiki/Creating-a-method-to-do-precalculation-once-per-test)
 + [Generate tests on the fly](/AlexeyDmitriev/JHelper/wiki/Generating-tests-on-the-fly)
-+ colorize an output to the console
++ [colorize an output to the console](/AlexeyDmitriev/JHelper/wiki/colorize-an-output)
 + and many other things.
